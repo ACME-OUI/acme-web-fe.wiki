@@ -12,7 +12,7 @@ git fetch [upstream remote name]
 git reset --hard [upstream remote name]/master
     ```
 3. Submit new features via a pull request to master
-    - Travis is currently running a PEP8 linter against every pull request. If your code does not pass pep8, it will not get merged!
+    - Travis is currently running a PEP8 linter against every pull request. If your code does not pass PEP8, it will not get merged!
 4. Any other developer on the team can merge a pull request, but only after they've pulled the changes and tried them out.
 
 We work in one week sprints, from Tuesday meeting to Tuesday meeting. Tasks for the sprint will be assigned via GitHub, and kept up to date in Confluence.
