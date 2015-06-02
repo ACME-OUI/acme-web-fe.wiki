@@ -22,7 +22,7 @@ The following are a couple simple tests for the acme-web-fe running locally. the
     *** Settings ***
     Library       Selenium Library  <- Importing the selenium library
 
-    *** Testcases ***
+    *** Server is up Test ***
     Testing if the server is up and running  <- a comment that is printed to the terminal before the test starts
       Start Selenium Server   <- starts the selenium server
       Open Browser  http://localhost:8000/acme/   <- opens your default browser and points it at localhost
@@ -32,7 +32,7 @@ The following are a couple simple tests for the acme-web-fe running locally. the
       Stop Selenium Server  <- more teardown
 
 
-    *** Testcases ***
+    *** Login Test ***
     Tests user login, not working yet
       Start Selenium Server
       Open Browser  http://localhost:8000/acme/login?next=/acme/
