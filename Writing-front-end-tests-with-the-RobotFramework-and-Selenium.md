@@ -1,7 +1,8 @@
 The RobotFramework is a generalized testing framework that can work with many languages, and by using the Selenium Library, allows us to exercise the front end as though a user were sitting there clicking their way through it. The setup is fairly easy, simply pip install robotframework, then go [here](https://code.google.com/p/robotframework-seleniumlibrary/downloads/list) and download the selenium library. Once you have downloaded and unzipped the library, cd to it and run python setup.py install.
 
 A test file takes the following form:
-`*** Settings ***
+`
+*** Settings ***
 List Of Settings
 
 *** Test Cases ***
@@ -9,7 +10,8 @@ Text to print when test starts
   Setup Keywords
   Keyword1 Keyword2  argument
   Keyword3
-  Teardown Keywords`
+  Teardown Keywords
+`
 
 Each file can contain as many test cases as you would like. An important thing to note is that words separated by one space are considered part of the same keyword, so for example Keyword1 Keyword2 is actually just one keyword, with two words in it, and then the argument after it must have two spaces to differentiate it.
 
