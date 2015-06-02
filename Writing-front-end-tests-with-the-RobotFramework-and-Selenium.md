@@ -22,25 +22,24 @@ The following are a couple simple tests for the acme-web-fe running locally. the
 `*** Settings ***
 Library       Selenium Library  <- Importing the selenium library
 
-*** Testcases ***
-Testing if the server is up and running  <- a comment that is printed to the terminal before the test starts
-  Start Selenium Server   <- starts the selenium server
-  Open Browser  http://localhost:8000/acme/   <- opens your default browser and points it at localhost
-  Maximize Browser Window
-  Page Should Contain  The company name in the Road Runner cartoons is ironic   <- this asserts that somewhere on the page is the text "The company name in the Road Runner cartoons is ironic" if this is true, the test passes
-  Close Browser  <- teardown 
-  Stop Selenium Server  <- more teardown
+    *** Testcases ***
+    Testing if the server is up and running  <- a comment that is printed to the terminal before the test starts
+      Start Selenium Server   <- starts the selenium server
+      Open Browser  http://localhost:8000/acme/   <- opens your default browser and points it at localhost
+      Maximize Browser Window
+      Page Should Contain  The company name in the Road Runner cartoons is ironic   <- this asserts that somewhere on the page is the text "The company name in the Road Runner cartoons is ironic" if this is true, the test passes
+      Close Browser  <- teardown 
+      Stop Selenium Server  <- more teardown
 
 
-*** Testcases ***
-Tests user login, not working yet
-  Start Selenium Server
-  Open Browser  http://localhost:8000/acme/login?next=/acme/
-  Maximize Browser Window
-  Input Username  testuser  <- inputs the text "testuser" into the Username field
-  Input Password  testuser  <- inputs the text "testuser" into the Password field
-  Click Button  sign-in  <- sends the click event to a button with the id="sign-in"
-  Page Should Contain  successfully loged in  <- checks that the page now has the login success text
-  Close Browser
-  Stop Selenium Server
-`
+    *** Testcases ***
+    Tests user login, not working yet
+      Start Selenium Server
+      Open Browser  http://localhost:8000/acme/login?next=/acme/
+      Maximize Browser Window
+      Input Username  testuser  <- inputs the text "testuser" into the Username field
+      Input Password  testuser  <- inputs the text "testuser" into the Password field
+      Click Button  sign-in  <- sends the click event to a button with the id="sign-in"
+      Page Should Contain  successfully loged in  <- checks that the page now has the login success text
+      Close Browser
+      Stop Selenium Server
