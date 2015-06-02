@@ -2,7 +2,7 @@ Please Keep this structure for adding new tests.
 
     >Tests
       >PyUnit
-        >admin
+        >admin (each .py in the app gets a test file)
           admin.py
         >issues
           issues.py
@@ -16,14 +16,22 @@ Please Keep this structure for adding new tests.
           page_1.py
           page_2.py
       >Robot
-        >admin
-          admin_load.txt
-          admin_bad_user.txt
+        >admin (each page gets a directory)
+          >admin_home
+            admin_load.txt
+          >admin_login
+            admin_bad_user.txt
         >issues
-          incomlete_issue.txt
+          >issue
+            incomlete_issue.txt
         >web_fe
-          good_login.txt
-          bad_login.txt
+          >login
+            good_login.txt
+            bad_login.txt
+          >dashboard
+            load_profile.txt
+            save_profile.txt
         >NEW_APP
-          feture_1.txt
-          feture_2.txt
+          >page_1
+            test_1.txt
+            test_2.txt
