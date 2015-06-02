@@ -6,12 +6,9 @@ A test file takes the following form:
     List Of Settings
 
     *** Test Cases ***
-    Text to print when test starts
-      Setup Keywords
-      Keyword1 Keyword2  argument
-      Keyword3
-      Teardown Keywords
-
+    Test1  arg1 arg2
+    Test2  arg1 arg2
+    TestN  arg1 arg2 arg3 arg4
 
 Each file can contain as many test cases as you would like. An important thing to note is that words separated by one space are considered part of the same keyword, so for example Keyword1 Keyword2 is actually just one keyword, with two words in it, and then the argument after it must have two spaces to differentiate it.
 
