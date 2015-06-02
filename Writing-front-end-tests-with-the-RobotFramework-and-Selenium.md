@@ -2,15 +2,15 @@ The RobotFramework is a generalized testing framework that can work with many la
 
 A test file takes the following form:
 `
-*** Settings ***
-List Of Settings
+    *** Settings ***
+    List Of Settings
 
-*** Test Cases ***
-Text to print when test starts
-  Setup Keywords
-  Keyword1 Keyword2  argument
-  Keyword3
-  Teardown Keywords
+    *** Test Cases ***
+    Text to print when test starts
+      Setup Keywords
+      Keyword1 Keyword2  argument
+      Keyword3
+      Teardown Keywords
 `
 
 Each file can contain as many test cases as you would like. An important thing to note is that words separated by one space are considered part of the same keyword, so for example Keyword1 Keyword2 is actually just one keyword, with two words in it, and then the argument after it must have two spaces to differentiate it.
