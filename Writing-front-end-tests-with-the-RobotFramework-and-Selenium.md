@@ -24,6 +24,7 @@ The Keyword section is the largest and most complex. Here you create any common 
 For a working example, the follow is my simple test to log in and check that the dashboard page is available.
 
 common_resources.txt
+    
     *** Settings ***
 
     Documentation  Resources needed by the dashboard test suite.
@@ -50,3 +51,19 @@ common_resources.txt
 	Input Text  password  testpass
 	Click Button  Sign In
 	Page Should Contain  successfully loged in
+
+open_dashboard.txt
+    
+    *** Settings ***
+
+    Documentation   A test suite for the dashboard
+    Resource        common_resources.txt
+    Suite Setup     Start Selenium Server
+    Suite Teardown  Stop Selenium Server
+
+    *** Testcases ***
+    Test The Dashboard Is Running
+      Open Browser And Log In
+      Go To  ${DASHBOARD}
+      Page Should Contain Element  toggle-left-a
+      Close Browser
