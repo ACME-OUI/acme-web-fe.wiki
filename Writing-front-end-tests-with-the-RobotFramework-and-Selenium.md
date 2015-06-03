@@ -44,13 +44,13 @@ common_resources.txt
     *** Keywords ***
 
     Open Browser And Log In
-	Open Browser  ${LOGIN URL}  ${BROWSER}
-	Maximize Browser Window
-	Title Should Be	 login
-	Input Text  username  testuser
-	Input Text  password  testpass
-	Click Button  Sign In
-	Page Should Contain  successfully loged in
+        Open Browser  ${LOGIN URL}  ${BROWSER}
+        Maximize Browser Window
+        Title Should Be	 login
+        Input Text  username  testuser
+        Input Text  password  testpass
+        Click Button  Sign In
+        Page Should Contain  successfully loged in
 
 open_dashboard.txt
     
