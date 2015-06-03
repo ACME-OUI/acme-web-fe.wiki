@@ -2,7 +2,7 @@ The RobotFramework is a generalized testing framework that can work with many la
 
 Each test suite should exist in its own directory under tests/robot. Inside each suites directory, there should be a common_resources.txt file to specify any variables the suite will need, and the each test type will exist in its own file. Each test file can have an arbitrary amount of tests, but they should all be related to each other. For example a log in test would be something like:
 
-test/
+test/\n
 ---login_tests/
 ------common_resources.txt
 ------valid_login.txt
