@@ -68,3 +68,13 @@ open_dashboard.txt
       Go To  ${DASHBOARD}
       Page Should Contain Element  toggle-left-a
       Close Browser
+
+
+The tests are then actually run by going to the test/ folder and either running the command
+    pybot test_dir
+
+or using the run_all script.
+    python run_tests.py someserver:PORT
+or
+    python run_tests.py
+to run your tests against your localhost:8000
