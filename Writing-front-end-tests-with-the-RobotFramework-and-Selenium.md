@@ -8,6 +8,7 @@ test/<br>
 ------valid_login.txt<br>
 ------invalid_login.txt<br>
 
+valid_login.txt would then hold several tests of different ways to log in successfully, and invalid_login.txt would hold all the many ways to fail to log in.
 
 The resource file has three sections, the Settings, Variables, and Keywords. Settings holds the documentation string for the test suite, and imports the selenium library. The Variables section holds any variables that will be common throughout the suite, marked as 
      ${VARIABLE_NAME}      value 
