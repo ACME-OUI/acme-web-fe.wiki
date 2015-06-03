@@ -3,10 +3,10 @@ The RobotFramework is a generalized testing framework that can work with many la
 Each test suite should exist in its own directory under tests/robot. Inside each suites directory, there should be a common_resources.txt file to specify any variables the suite will need, and the each test type will exist in its own file. Each test file can have an arbitrary amount of tests, but they should all be related to each other. For example a log in test would be something like:
 
 test/<br>
----login_tests/
-------common_resources.txt
-------valid_login.txt
-------invalid_login.txt
+---login_tests/<br>
+------common_resources.txt<br>
+------valid_login.txt<br>
+------invalid_login.txt<br>
 
 
 The resource file has three sections, the Settings, Variables, and Keywords. Settings holds the documentation string for the test suite, and imports the selenium library. The Variables section holds any variables that will be common throughout the suite, marked as 
@@ -19,4 +19,34 @@ The Keyword section is the largest and most complex. Here you create any common 
        Open Browser  ${ADDRESS}  ${BROWSER}
        Go To  ${url}
        Page Should Contain Element  ${element}
-    
+
+
+For a working example, the follow is my simple test to log in and check that the dashboard page is available.
+
+common_resources.txt
+    *** Settings ***
+
+    Documentation  Resources needed by the dashboard test suite.
+    Library        SeleniumLibrary
+
+
+    *** Variables ***
+
+    ${SERVER}			localhost:8000
+    ${DASHBOARD}		http://${SERVER}/acme/grid/
+    ${LOGIN URL}		http://${SERVER}/acme/login?next=/acme/
+    ${BROWSER}			googlechrome
+    ${VALID_USER}		testuser
+    ${VALID_PASS}		testpass
+
+
+    *** Keywords ***
+
+    Open Browser And Log In
+	Open Browser  ${LOGIN URL}  ${BROWSER}
+	Maximize Browser Window
+	Title Should Be	 login
+	Input Text  username  testuser
+	Input Text  password  testpass
+	Click Button  Sign In
+	Page Should Contain  successfully loged in
