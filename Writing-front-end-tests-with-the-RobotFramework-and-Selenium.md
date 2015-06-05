@@ -14,7 +14,7 @@ The resource file has three sections, the Settings, Variables, and Keywords. Set
      ${VARIABLE_NAME}      value 
 
 
-The Keyword section is the largest and most complex. Here you create any common functions that you may need to do several times throughout the suite. Generally anything that takes more then one or two of the default selenium keywords should be made into its own. An example keyword would be:
+The Keyword section is the largest and most complex. Here you create any common functions that you may need to do several times throughout the suite. Generally anything that takes more then one or two of the default selenium keywords should be made into its own. A good resource for the built in Selenium keywords [can be found here](http://robotframework.org/SwingLibrary/SwingLibrary-1.9.2.html). An example keyword would be:
 
     This Is An Example Keyword  [Arguments]  ${url}   ${element}
        Open Browser  ${ADDRESS}  ${BROWSER}
