@@ -23,20 +23,20 @@ acme-uvcdat.ornl.gov
 * Reachable by ssh
 * Uv-cdat vis server running vtk web is on this vm
 
-acme-ea.ornl.gov #
+acme-ea.ornl.gov ^
 * Apache is running
 * django is running
 * Site is up, never worked
 * This site should be taken down and Sams Viewer should be running here’
 * This was a John H VM I think I was given access to help deploy his viewer
 
-acme-ui.ornl.gov # (esgvm-04-node1.ornl.gov) 
+acme-ui.ornl.gov ^ (esgvm-04-node1.ornl.gov) 
 * not reachable by ping or ssh
 * No service running (apache / tomcat not running)
 * I’m not sure what was on this server / at this url
 * in an email from John H 3/3/14 I think acme-ui and acme-ea are the same VM http://acme-ui.ornl.gov:8081/exploratory_analysis/
 
-#on the same VM?
+^on the same VM?
 
 
 
