@@ -27,7 +27,8 @@ acme-ea.ornl.gov ^
 * Apache is running
 * django is running
 * Site is up, never worked
-* This site should be taken down and Sams Viewer should be running here’
+* ~~This site should be taken down and Sams Viewer should be running here~~
+* this site is running Sam's Viewer
 * This was a John H VM I think I was given access to help deploy his viewer
 
 acme-ui.ornl.gov ^ (esgvm-04-node1.ornl.gov) 
