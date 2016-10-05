@@ -1,6 +1,6 @@
 acmetest.ornl.gov 
 * not reachable by ping
-*tomcat service is down acmetest.ornl.gov/alfresco is the velo service
+* tomcat service is down acmetest.ornl.gov/alfresco is the velo service
 * Apache is running
 * reachable from ssh
 * set up by Zoe G 2/12/14 http://acmetest.ornl.gov/alfresco/service/cssef/listWorkflowPackageTemplates
@@ -38,7 +38,7 @@ acme-ea.ornl.gov
 
 *on the same box
 
-## ACME Demos
+## ACME Demos from Dec. 2014
 <p>
 <ul>
   <li><a href="http://uvcdat.llnl.gov/mov/LLNL_acme-web-fe.mov">ACME Web Frontend</a></li>
